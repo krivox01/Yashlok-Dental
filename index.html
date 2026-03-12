@@ -1,0 +1,1581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yashlok Dental – Premium Dental Care in Indore</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  :root {
+    --primary: #1976D2;
+    --primary-dark: #0d47a1;
+    --primary-light: #42a5f5;
+    --secondary: #E3F2FD;
+    --accent: #4DD0E1;
+    --accent-dark: #00acc1;
+    --white: #ffffff;
+    --gray-50: #f8fafc;
+    --gray-100: #f1f5f9;
+    --gray-200: #e2e8f0;
+    --gray-400: #94a3b8;
+    --gray-600: #475569;
+    --gray-800: #1e293b;
+    --text: #1a2332;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+    --shadow: 0 4px 20px rgba(25,118,210,0.12);
+    --shadow-lg: 0 12px 40px rgba(25,118,210,0.18);
+    --radius: 16px;
+    --radius-sm: 10px;
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Open Sans', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    overflow-x: hidden;
+    line-height: 1.7;
+  }
+
+  h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; }
+
+  /* ==================== NAV ==================== */
+  nav {
+    position: fixed; top: 0; width: 100%; z-index: 1000;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(25,118,210,0.1);
+    padding: 0 5%;
+    transition: var(--transition);
+    box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+  }
+
+  .nav-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 70px; max-width: 1200px; margin: 0 auto;
+  }
+
+  .logo {
+    display: flex; align-items: center; gap: 10px; text-decoration: none;
+  }
+
+  .logo-icon {
+    width: 44px; height: 44px; border-radius: 12px;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 4px 12px rgba(25,118,210,0.3);
+  }
+
+  .logo-icon i { color: white; font-size: 20px; }
+
+  .logo-text { display: flex; flex-direction: column; }
+
+  .logo-name {
+    font-family: 'Poppins', sans-serif; font-weight: 700;
+    font-size: 1.1rem; color: var(--primary); line-height: 1.2;
+  }
+
+  .logo-sub {
+    font-size: 0.65rem; color: var(--gray-400); font-weight: 500;
+    text-transform: uppercase; letter-spacing: 1px;
+  }
+
+  .nav-links {
+    display: flex; align-items: center; gap: 2px; list-style: none;
+  }
+
+  .nav-links a {
+    text-decoration: none; color: var(--gray-600);
+    font-size: 0.85rem; font-weight: 500; padding: 8px 14px;
+    border-radius: 8px; transition: var(--transition);
+  }
+
+  .nav-links a:hover { color: var(--primary); background: var(--secondary); }
+
+  .nav-cta {
+    background: linear-gradient(135deg, var(--primary), var(--primary-light)) !important;
+    color: white !important; border-radius: 25px !important;
+    padding: 8px 20px !important; box-shadow: 0 4px 12px rgba(25,118,210,0.3);
+  }
+
+  .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(25,118,210,0.4) !important; }
+
+  .hamburger {
+    display: none; flex-direction: column; gap: 5px; cursor: pointer;
+    background: none; border: none; padding: 5px;
+  }
+
+  .hamburger span {
+    display: block; width: 24px; height: 2px;
+    background: var(--gray-600); border-radius: 2px; transition: var(--transition);
+  }
+
+  .mobile-menu {
+    display: none; position: fixed; top: 70px; left: 0; right: 0;
+    background: white; border-bottom: 1px solid var(--gray-200);
+    padding: 20px; z-index: 999; box-shadow: var(--shadow-lg);
+  }
+
+  .mobile-menu.open { display: block; }
+
+  .mobile-menu ul { list-style: none; }
+
+  .mobile-menu ul li { padding: 12px 0; border-bottom: 1px solid var(--gray-100); }
+
+  .mobile-menu ul li:last-child { border-bottom: none; }
+
+  .mobile-menu a {
+    text-decoration: none; color: var(--gray-600); font-weight: 500;
+    font-size: 0.95rem; display: block;
+  }
+
+  /* ==================== HERO ==================== */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0d2b6e 0%, #1565c0 40%, #1976D2 65%, #0097a7 100%);
+    position: relative; display: flex; align-items: center;
+    padding: 100px 5% 60px;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: ''; position: absolute; inset: 0;
+    background: url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=1600&q=80') center/cover no-repeat;
+    opacity: 0.12;
+  }
+
+  .hero-decor {
+    position: absolute; border-radius: 50%;
+    background: rgba(77,208,225,0.15);
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .hero-decor-1 { width: 400px; height: 400px; top: -100px; right: -100px; animation-delay: 0s; }
+  .hero-decor-2 { width: 250px; height: 250px; bottom: -50px; left: -80px; animation-delay: 2s; }
+  .hero-decor-3 { width: 150px; height: 150px; top: 30%; right: 20%; animation-delay: 4s; }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+
+  .hero-inner {
+    position: relative; z-index: 2;
+    max-width: 1200px; margin: 0 auto; width: 100%;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+  }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(255,255,255,0.15); backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.25); border-radius: 50px;
+    padding: 8px 18px; color: white; font-size: 0.8rem; font-weight: 500;
+    margin-bottom: 24px;
+  }
+
+  .hero-badge i { color: var(--accent); }
+
+  .hero h1 {
+    font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 800;
+    color: white; line-height: 1.2; margin-bottom: 20px;
+  }
+
+  .hero h1 span {
+    background: linear-gradient(135deg, var(--accent), #80deea);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero p {
+    color: rgba(255,255,255,0.85); font-size: 1.05rem;
+    max-width: 500px; margin-bottom: 36px; line-height: 1.8;
+  }
+
+  .hero-buttons { display: flex; gap: 14px; flex-wrap: wrap; }
+
+  .btn-primary {
+    background: linear-gradient(135deg, #4DD0E1, #00acc1);
+    color: white; padding: 14px 30px; border-radius: 50px;
+    text-decoration: none; font-weight: 600; font-size: 0.95rem;
+    display: inline-flex; align-items: center; gap: 8px;
+    box-shadow: 0 6px 20px rgba(77,208,225,0.4);
+    transition: var(--transition); border: none; cursor: pointer;
+  }
+
+  .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(77,208,225,0.5); }
+
+  .btn-outline {
+    background: rgba(255,255,255,0.12); backdrop-filter: blur(10px);
+    border: 2px solid rgba(255,255,255,0.5); color: white;
+    padding: 14px 30px; border-radius: 50px; text-decoration: none;
+    font-weight: 600; font-size: 0.95rem;
+    display: inline-flex; align-items: center; gap: 8px;
+    transition: var(--transition);
+  }
+
+  .btn-outline:hover { background: rgba(255,255,255,0.22); transform: translateY(-3px); }
+
+  .hero-stats {
+    display: flex; gap: 28px; margin-top: 40px;
+    padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.2);
+    flex-wrap: wrap;
+  }
+
+  .hero-stat { text-align: left; }
+
+  .hero-stat strong {
+    display: block; font-family: 'Poppins', sans-serif;
+    font-size: 1.6rem; font-weight: 800; color: white;
+  }
+
+  .hero-stat span { font-size: 0.8rem; color: rgba(255,255,255,0.7); }
+
+  .hero-image-wrap {
+    position: relative; display: flex; justify-content: center;
+  }
+
+  .hero-img-card {
+    border-radius: 24px; overflow: hidden;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+    transform: perspective(1000px) rotateY(-5deg);
+    transition: var(--transition);
+    max-width: 440px; width: 100%;
+  }
+
+  .hero-img-card:hover { transform: perspective(1000px) rotateY(0deg); }
+
+  .hero-img-card img { width: 100%; height: 420px; object-fit: cover; display: block; }
+
+  .hero-badge-float {
+    position: absolute; bottom: 20px; left: -10px;
+    background: white; border-radius: 14px; padding: 14px 18px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    display: flex; align-items: center; gap: 10px;
+    animation: float 4s ease-in-out infinite;
+  }
+
+  .hero-badge-float-icon {
+    width: 38px; height: 38px; border-radius: 10px;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  .hero-badge-float-icon i { color: white; font-size: 16px; }
+
+  .hero-badge-float p { font-size: 0.75rem; color: var(--gray-400); margin: 0; }
+
+  .hero-badge-float strong { font-family: 'Poppins', sans-serif; font-size: 0.85rem; color: var(--text); }
+
+  /* ==================== SECTIONS COMMON ==================== */
+  section { padding: 80px 5%; }
+
+  .section-inner { max-width: 1200px; margin: 0 auto; }
+
+  .section-label {
+    display: inline-flex; align-items: center; gap: 8px;
+    color: var(--primary); font-size: 0.8rem; font-weight: 600;
+    text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px;
+  }
+
+  .section-label::before {
+    content: ''; width: 24px; height: 3px;
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+    border-radius: 2px;
+  }
+
+  .section-title {
+    font-size: clamp(1.7rem, 3vw, 2.4rem); font-weight: 700;
+    color: var(--text); margin-bottom: 14px; line-height: 1.3;
+  }
+
+  .section-title span { color: var(--primary); }
+
+  .section-sub {
+    color: var(--gray-600); max-width: 540px;
+    font-size: 1rem; line-height: 1.8;
+  }
+
+  /* ==================== HIGHLIGHTS ==================== */
+  .highlights { background: var(--secondary); }
+
+  .highlights-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+    margin-top: 50px;
+  }
+
+  .highlight-card {
+    background: white; border-radius: var(--radius); padding: 30px 24px;
+    text-align: center; transition: var(--transition);
+    border: 1px solid rgba(25,118,210,0.08);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .highlight-card:hover {
+    transform: translateY(-8px); box-shadow: var(--shadow-lg);
+    border-color: rgba(25,118,210,0.2);
+  }
+
+  .highlight-icon {
+    width: 64px; height: 64px; margin: 0 auto 18px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, var(--secondary), #bbdefb);
+    display: flex; align-items: center; justify-content: center;
+    transition: var(--transition);
+  }
+
+  .highlight-card:hover .highlight-icon {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+  }
+
+  .highlight-icon i {
+    font-size: 26px; color: var(--primary); transition: var(--transition);
+  }
+
+  .highlight-card:hover .highlight-icon i { color: white; }
+
+  .highlight-card h3 {
+    font-size: 1rem; font-weight: 600; color: var(--text); margin-bottom: 8px;
+  }
+
+  .highlight-card p { font-size: 0.85rem; color: var(--gray-600); line-height: 1.7; }
+
+  /* ==================== ABOUT ==================== */
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 70px;
+    align-items: center; margin-top: 20px;
+  }
+
+  .about-img-wrap { position: relative; }
+
+  .about-img {
+    border-radius: 24px; overflow: hidden;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .about-img img { width: 100%; height: 420px; object-fit: cover; display: block; }
+
+  .about-badge {
+    position: absolute; bottom: -20px; right: -20px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: white; border-radius: 16px; padding: 18px 22px;
+    text-align: center; box-shadow: 0 8px 24px rgba(25,118,210,0.35);
+  }
+
+  .about-badge strong { display: block; font-size: 2rem; font-weight: 800; }
+  .about-badge span { font-size: 0.75rem; opacity: 0.85; }
+
+  .about-content { padding-left: 20px; }
+
+  .about-features { display: flex; flex-direction: column; gap: 16px; margin: 28px 0; }
+
+  .about-feat {
+    display: flex; align-items: flex-start; gap: 14px;
+    padding: 16px; border-radius: 12px; background: var(--gray-50);
+    border: 1px solid var(--gray-200); transition: var(--transition);
+  }
+
+  .about-feat:hover { border-color: var(--primary); background: var(--secondary); }
+
+  .about-feat-icon {
+    width: 40px; height: 40px; flex-shrink: 0; border-radius: 10px;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  .about-feat-icon i { color: white; font-size: 16px; }
+
+  .about-feat h4 { font-size: 0.9rem; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+  .about-feat p { font-size: 0.82rem; color: var(--gray-600); line-height: 1.6; }
+
+  /* ==================== SERVICES ==================== */
+  .services { background: var(--gray-50); }
+
+  .services-header { text-align: center; margin-bottom: 50px; }
+
+  .services-header .section-label,
+  .services-header .section-title,
+  .services-header .section-sub { text-align: center; }
+
+  .services-header .section-label { justify-content: center; }
+  .services-header .section-sub { margin: 0 auto; }
+
+  .services-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+  }
+
+  .service-card {
+    background: white; border-radius: var(--radius); padding: 32px 26px;
+    transition: var(--transition); border: 1px solid var(--gray-200);
+    box-shadow: var(--shadow-sm); cursor: default; position: relative; overflow: hidden;
+  }
+
+  .service-card::after {
+    content: ''; position: absolute; bottom: 0; left: 0; right: 0;
+    height: 3px; background: linear-gradient(90deg, var(--primary), var(--accent));
+    transform: scaleX(0); transition: var(--transition);
+  }
+
+  .service-card:hover {
+    transform: translateY(-8px); box-shadow: var(--shadow-lg);
+    border-color: rgba(25,118,210,0.2);
+  }
+
+  .service-card:hover::after { transform: scaleX(1); }
+
+  .service-icon {
+    width: 60px; height: 60px; border-radius: 16px;
+    background: linear-gradient(135deg, var(--secondary), #bbdefb);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 20px; transition: var(--transition);
+  }
+
+  .service-card:hover .service-icon {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+  }
+
+  .service-icon i {
+    font-size: 24px; color: var(--primary); transition: var(--transition);
+  }
+
+  .service-card:hover .service-icon i { color: white; }
+
+  .service-card h3 {
+    font-size: 1.05rem; font-weight: 600; color: var(--text);
+    margin-bottom: 10px;
+  }
+
+  .service-card p { font-size: 0.85rem; color: var(--gray-600); line-height: 1.7; }
+
+  /* ==================== APPOINTMENT FORM ==================== */
+  .appointment {
+    background: linear-gradient(135deg, #0d47a1 0%, #1976D2 50%, #0097a7 100%);
+    position: relative; overflow: hidden;
+  }
+
+  .appointment::before {
+    content: ''; position: absolute; inset: 0;
+    background: url('https://images.unsplash.com/photo-1588776814546-1ffbb8c2b9d0?w=1200&q=80') center/cover no-repeat;
+    opacity: 0.06;
+  }
+
+  .appt-inner {
+    position: relative; z-index: 2;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center;
+    max-width: 1200px; margin: 0 auto;
+  }
+
+  .appt-content h2 {
+    font-size: clamp(1.8rem, 3vw, 2.4rem); font-weight: 700;
+    color: white; margin-bottom: 16px;
+  }
+
+  .appt-content p { color: rgba(255,255,255,0.8); font-size: 1rem; line-height: 1.8; margin-bottom: 30px; }
+
+  .appt-info { display: flex; flex-direction: column; gap: 16px; }
+
+  .appt-info-item {
+    display: flex; align-items: center; gap: 14px;
+    color: rgba(255,255,255,0.9); font-size: 0.9rem;
+  }
+
+  .appt-info-item i {
+    width: 36px; height: 36px; border-radius: 10px;
+    background: rgba(255,255,255,0.15); display: flex; align-items: center;
+    justify-content: center; color: var(--accent); font-size: 15px; flex-shrink: 0;
+  }
+
+  .appt-form {
+    background: white; border-radius: 24px; padding: 40px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+  }
+
+  .appt-form h3 {
+    font-size: 1.3rem; font-weight: 700; color: var(--text); margin-bottom: 24px;
+  }
+
+  .form-group { margin-bottom: 18px; }
+
+  .form-group label {
+    display: block; font-size: 0.82rem; font-weight: 600;
+    color: var(--gray-600); margin-bottom: 8px;
+  }
+
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    width: 100%; padding: 12px 16px; border-radius: 12px;
+    border: 1.5px solid var(--gray-200); font-family: 'Open Sans', sans-serif;
+    font-size: 0.9rem; color: var(--text); transition: var(--transition);
+    outline: none; background: var(--gray-50);
+  }
+
+  .form-group input:focus,
+  .form-group textarea:focus,
+  .form-group select:focus {
+    border-color: var(--primary); background: white;
+    box-shadow: 0 0 0 4px rgba(25,118,210,0.1);
+  }
+
+  .form-group textarea { resize: vertical; min-height: 90px; }
+
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+  .btn-form {
+    width: 100%; padding: 14px; border-radius: 12px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    color: white; font-weight: 600; font-size: 0.95rem;
+    border: none; cursor: pointer; transition: var(--transition);
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    box-shadow: 0 6px 20px rgba(25,118,210,0.3);
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .btn-form:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(25,118,210,0.4); }
+
+  /* ==================== REVIEWS ==================== */
+  .reviews-header { text-align: center; margin-bottom: 50px; }
+
+  .rating-banner {
+    display: flex; align-items: center; justify-content: center; gap: 14px;
+    margin: 16px auto 40px; flex-wrap: wrap;
+  }
+
+  .stars { display: flex; gap: 4px; }
+  .stars i { color: #f59e0b; font-size: 22px; }
+
+  .rating-text strong { font-size: 2rem; font-weight: 800; color: var(--text); }
+  .rating-text span { color: var(--gray-600); font-size: 0.9rem; }
+
+  .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+
+  .review-card {
+    background: white; border-radius: var(--radius); padding: 28px;
+    box-shadow: var(--shadow); border: 1px solid var(--gray-200);
+    transition: var(--transition); position: relative;
+  }
+
+  .review-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+
+  .review-card::before {
+    content: '\201C'; font-family: Georgia, serif; font-size: 5rem;
+    color: var(--secondary); position: absolute; top: 10px; right: 20px;
+    line-height: 1;
+  }
+
+  .reviewer {
+    display: flex; align-items: center; gap: 12px; margin-bottom: 16px;
+  }
+
+  .reviewer-avatar {
+    width: 48px; height: 48px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    display: flex; align-items: center; justify-content: center;
+    color: white; font-weight: 700; font-size: 1.1rem;
+    font-family: 'Poppins', sans-serif; flex-shrink: 0;
+  }
+
+  .reviewer-info strong { font-size: 0.95rem; font-weight: 600; color: var(--text); display: block; }
+  .reviewer-info span { font-size: 0.78rem; color: var(--gray-400); }
+
+  .review-stars { display: flex; gap: 3px; margin-bottom: 14px; }
+  .review-stars i { color: #f59e0b; font-size: 14px; }
+
+  .review-text { font-size: 0.88rem; color: var(--gray-600); line-height: 1.8; }
+
+  /* ==================== GALLERY ==================== */
+  .gallery { background: var(--gray-50); }
+
+  .gallery-tabs {
+    display: flex; gap: 8px; margin: 20px 0 36px; flex-wrap: wrap;
+  }
+
+  .gallery-tab {
+    padding: 8px 20px; border-radius: 25px; font-size: 0.85rem; font-weight: 500;
+    cursor: pointer; transition: var(--transition); border: 2px solid var(--gray-200);
+    background: white; color: var(--gray-600);
+  }
+
+  .gallery-tab.active {
+    background: var(--primary); color: white; border-color: var(--primary);
+    box-shadow: 0 4px 12px rgba(25,118,210,0.25);
+  }
+
+  .gallery-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+  }
+
+  .gallery-item {
+    border-radius: var(--radius-sm); overflow: hidden;
+    position: relative; cursor: pointer;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .gallery-item:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+
+  .gallery-item img {
+    width: 100%; height: 100%; object-fit: cover; display: block;
+    min-height: 180px; transition: transform 0.4s ease;
+  }
+
+  .gallery-item:hover img { transform: scale(1.07); }
+
+  .gallery-item::after {
+    content: '\f00e'; font-family: 'Font Awesome 6 Free'; font-weight: 900;
+    position: absolute; inset: 0; background: rgba(25,118,210,0.35);
+    display: flex; align-items: center; justify-content: center;
+    color: white; font-size: 1.5rem; opacity: 0; transition: var(--transition);
+  }
+
+  .gallery-item:hover::after { opacity: 1; }
+
+  /* Transformations */
+  .transformations-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+    margin-top: 20px;
+  }
+
+  .transform-card {
+    border-radius: var(--radius); overflow: hidden;
+    box-shadow: var(--shadow); transition: var(--transition);
+    border: 1px solid var(--gray-200);
+  }
+
+  .transform-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+
+  .transform-images {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 2px;
+  }
+
+  .transform-images img { width: 100%; height: 130px; object-fit: cover; display: block; }
+
+  .transform-label {
+    padding: 14px 16px;
+    display: flex; justify-content: space-between; align-items: center;
+    background: white;
+  }
+
+  .transform-label span {
+    font-size: 0.78rem; font-weight: 600; padding: 4px 10px; border-radius: 20px;
+  }
+
+  .label-before { background: #fee2e2; color: #dc2626; }
+  .label-after { background: #dcfce7; color: #16a34a; }
+
+  .transform-title {
+    padding: 0 16px 14px; background: white;
+    font-size: 0.85rem; font-weight: 600; color: var(--text);
+  }
+
+  /* ==================== MAP ==================== */
+  .map-section { padding: 80px 5%; background: white; }
+
+  .map-grid {
+    display: grid; grid-template-columns: 1fr 1.8fr; gap: 40px;
+    align-items: stretch; max-width: 1200px; margin: 0 auto;
+  }
+
+  .map-info { display: flex; flex-direction: column; gap: 20px; }
+
+  .map-info-card {
+    background: var(--gray-50); border-radius: var(--radius); padding: 22px;
+    border: 1px solid var(--gray-200);
+  }
+
+  .map-info-card h4 {
+    font-size: 0.85rem; font-weight: 600; color: var(--gray-400);
+    text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px;
+  }
+
+  .map-info-card p, .map-info-card a {
+    font-size: 0.9rem; color: var(--text); text-decoration: none;
+    display: flex; align-items: center; gap: 8px; line-height: 1.7;
+  }
+
+  .map-info-card a:hover { color: var(--primary); }
+  .map-info-card i { color: var(--primary); font-size: 0.85rem; }
+
+  .map-frame {
+    border-radius: var(--radius); overflow: hidden;
+    box-shadow: var(--shadow-lg); height: 380px;
+  }
+
+  .map-frame iframe { width: 100%; height: 100%; border: none; display: block; }
+
+  /* ==================== FAQ ==================== */
+  .faq { background: var(--secondary); }
+
+  .faq-header { text-align: center; margin-bottom: 50px; }
+
+  .faq-list { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+
+  .faq-item {
+    background: white; border-radius: var(--radius); overflow: hidden;
+    border: 1px solid var(--gray-200); transition: var(--transition);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .faq-item.open { border-color: rgba(25,118,210,0.3); box-shadow: var(--shadow); }
+
+  .faq-q {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 24px; cursor: pointer; user-select: none;
+    gap: 14px;
+  }
+
+  .faq-q h4 { font-size: 0.95rem; font-weight: 600; color: var(--text); }
+
+  .faq-toggle {
+    width: 32px; height: 32px; border-radius: 50%; flex-shrink: 0;
+    background: var(--secondary); display: flex; align-items: center;
+    justify-content: center; transition: var(--transition);
+  }
+
+  .faq-toggle i { color: var(--primary); font-size: 12px; transition: var(--transition); }
+  .faq-item.open .faq-toggle { background: var(--primary); }
+  .faq-item.open .faq-toggle i { color: white; transform: rotate(180deg); }
+
+  .faq-a {
+    display: none; padding: 0 24px 20px;
+    font-size: 0.88rem; color: var(--gray-600); line-height: 1.8;
+    border-top: 1px solid var(--gray-100);
+    padding-top: 16px;
+  }
+
+  .faq-item.open .faq-a { display: block; }
+
+  /* ==================== FOOTER ==================== */
+  footer {
+    background: #0a1628;
+    color: rgba(255,255,255,0.7);
+    padding: 60px 5% 0;
+  }
+
+  .footer-grid {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 48px; max-width: 1200px; margin: 0 auto; padding-bottom: 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .footer-brand .logo-name { color: white; font-size: 1.2rem; }
+  .footer-brand .logo-sub { color: rgba(255,255,255,0.4); }
+
+  .footer-brand p {
+    font-size: 0.85rem; color: rgba(255,255,255,0.55); margin: 18px 0 24px;
+    line-height: 1.8;
+  }
+
+  .footer-social { display: flex; gap: 10px; }
+
+  .footer-social a {
+    width: 38px; height: 38px; border-radius: 10px;
+    background: rgba(255,255,255,0.08);
+    display: flex; align-items: center; justify-content: center;
+    color: rgba(255,255,255,0.6); text-decoration: none;
+    transition: var(--transition); font-size: 15px;
+  }
+
+  .footer-social a:hover { background: var(--primary); color: white; }
+
+  .footer-col h5 {
+    font-family: 'Poppins', sans-serif; font-weight: 600;
+    color: white; font-size: 0.9rem; margin-bottom: 20px;
+    padding-bottom: 10px; border-bottom: 2px solid var(--primary);
+    display: inline-block;
+  }
+
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+
+  .footer-col ul li a {
+    text-decoration: none; color: rgba(255,255,255,0.55);
+    font-size: 0.85rem; transition: var(--transition);
+    display: flex; align-items: center; gap: 6px;
+  }
+
+  .footer-col ul li a:hover { color: var(--accent); padding-left: 4px; }
+  .footer-col ul li a i { font-size: 10px; color: var(--primary); }
+
+  .footer-contact { display: flex; flex-direction: column; gap: 12px; }
+
+  .footer-contact-item {
+    display: flex; align-items: flex-start; gap: 10px;
+    font-size: 0.85rem; color: rgba(255,255,255,0.55);
+  }
+
+  .footer-contact-item i { color: var(--accent); font-size: 14px; margin-top: 2px; flex-shrink: 0; }
+
+  .footer-contact-item a {
+    color: rgba(255,255,255,0.55); text-decoration: none; transition: var(--transition);
+  }
+
+  .footer-contact-item a:hover { color: var(--accent); }
+
+  .footer-bottom {
+    max-width: 1200px; margin: 0 auto;
+    padding: 22px 0;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 0.8rem; color: rgba(255,255,255,0.35); flex-wrap: wrap; gap: 10px;
+  }
+
+  .footer-bottom a { color: rgba(255,255,255,0.45); text-decoration: none; }
+  .footer-bottom a:hover { color: var(--accent); }
+
+  /* ==================== FLOATING BUTTONS ==================== */
+  .whatsapp-float {
+    position: fixed; bottom: 90px; right: 24px;
+    width: 56px; height: 56px; border-radius: 50%;
+    background: #25d366; color: white;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 26px; box-shadow: 0 6px 20px rgba(37,211,102,0.4);
+    text-decoration: none; z-index: 998;
+    animation: pulse-green 2.5s infinite;
+    transition: var(--transition);
+  }
+
+  .whatsapp-float:hover { transform: scale(1.1); }
+
+  @keyframes pulse-green {
+    0%, 100% { box-shadow: 0 6px 20px rgba(37,211,102,0.4); }
+    50% { box-shadow: 0 6px 32px rgba(37,211,102,0.7); }
+  }
+
+  .call-float {
+    position: fixed; bottom: 24px; right: 24px;
+    width: 56px; height: 56px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: white; display: flex; align-items: center; justify-content: center;
+    font-size: 22px; box-shadow: 0 6px 20px rgba(25,118,210,0.4);
+    text-decoration: none; z-index: 998;
+    animation: pulse-blue 2.5s infinite 1s;
+    transition: var(--transition);
+  }
+
+  .call-float:hover { transform: scale(1.1); }
+
+  @keyframes pulse-blue {
+    0%, 100% { box-shadow: 0 6px 20px rgba(25,118,210,0.4); }
+    50% { box-shadow: 0 6px 32px rgba(25,118,210,0.7); }
+  }
+
+  .sticky-call {
+    display: none; position: fixed; bottom: 0; left: 0; right: 0;
+    z-index: 997; padding: 12px 16px;
+    background: white; box-shadow: 0 -4px 20px rgba(0,0,0,0.12);
+    border-top: 1px solid var(--gray-200);
+  }
+
+  .sticky-call a {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    color: white; border-radius: 12px; padding: 14px;
+    text-decoration: none; font-weight: 600; font-size: 1rem;
+    box-shadow: 0 4px 14px rgba(25,118,210,0.35);
+  }
+
+  /* ==================== RESPONSIVE ==================== */
+  @media (max-width: 992px) {
+    .highlights-grid { grid-template-columns: repeat(2, 1fr); }
+    .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    .about-content { padding-left: 0; }
+    .about-badge { bottom: 10px; right: 10px; }
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .appt-inner { grid-template-columns: 1fr; gap: 40px; }
+    .appt-content { order: 2; }
+    .reviews-grid { grid-template-columns: 1fr 1fr; }
+    .transformations-grid { grid-template-columns: 1fr 1fr; }
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    .gallery-item:nth-child(1) { grid-column: span 1; grid-row: span 1; }
+    .map-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .hero-inner { grid-template-columns: 1fr; text-align: center; }
+    .hero p { max-width: 100%; }
+    .hero-buttons { justify-content: center; }
+    .hero-stats { justify-content: center; }
+    .hero-image-wrap { display: none; }
+    nav .nav-links { display: none; }
+    .hamburger { display: flex; }
+  }
+
+  @media (max-width: 600px) {
+    section { padding: 60px 4%; }
+    .highlights-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
+    .services-grid { grid-template-columns: 1fr; }
+    .reviews-grid { grid-template-columns: 1fr; }
+    .transformations-grid { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; }
+    .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+    .form-grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 1.9rem; }
+    .appt-form { padding: 24px; }
+    .sticky-call { display: block; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== NAV ==================== -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <div class="logo-icon"><i class="fa-solid fa-tooth"></i></div>
+      <div class="logo-text">
+        <span class="logo-name">Yashlok Dental</span>
+        <span class="logo-sub">Indore, India</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#appointment" class="nav-cta">Book Appointment</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#about" onclick="toggleMenu()">About</a></li>
+    <li><a href="#services" onclick="toggleMenu()">Services</a></li>
+    <li><a href="#appointment" onclick="toggleMenu()">Book Appointment</a></li>
+    <li><a href="#reviews" onclick="toggleMenu()">Reviews</a></li>
+    <li><a href="#gallery" onclick="toggleMenu()">Gallery</a></li>
+    <li><a href="#faq" onclick="toggleMenu()">FAQ</a></li>
+    <li><a href="tel:8319323797"><i class="fa-solid fa-phone"></i> &nbsp;Call: 8319323797</a></li>
+  </ul>
+</div>
+
+<!-- ==================== HERO ==================== -->
+<section class="hero" id="home">
+  <div class="hero-decor hero-decor-1"></div>
+  <div class="hero-decor hero-decor-2"></div>
+  <div class="hero-decor hero-decor-3"></div>
+
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">
+        <i class="fa-solid fa-star"></i>
+        Rated 4.8/5 by 160+ Happy Patients
+      </div>
+      <h1>Your Trusted Dental Care Partner in <span>Indore</span></h1>
+      <p>Yashlok Dental offers modern dental treatments with a focus on patient comfort, precision care, and beautiful smiles.</p>
+      <div class="hero-buttons">
+        <a href="#appointment" class="btn-primary">
+          <i class="fa-solid fa-calendar-check"></i> Book Appointment
+        </a>
+        <a href="tel:8319323797" class="btn-outline">
+          <i class="fa-solid fa-phone"></i> Call Now
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <strong>10+</strong>
+          <span>Years Experience</span>
+        </div>
+        <div class="hero-stat">
+          <strong>160+</strong>
+          <span>Happy Patients</span>
+        </div>
+        <div class="hero-stat">
+          <strong>4.8★</strong>
+          <span>Patient Rating</span>
+        </div>
+        <div class="hero-stat">
+          <strong>15+</strong>
+          <span>Treatments</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-img-card">
+        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=800&q=80" alt="Happy patient at Yashlok Dental">
+      </div>
+      <div class="hero-badge-float">
+        <div class="hero-badge-float-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <div>
+          <strong>Safe & Hygienic</strong>
+          <p>Sterilized Equipment</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== HIGHLIGHTS ==================== -->
+<section class="highlights" id="highlights">
+  <div class="section-inner">
+    <div style="text-align:center">
+      <div class="section-label" style="justify-content:center">Why Choose Us</div>
+      <h2 class="section-title">Why Patients <span>Love Yashlok Dental</span></h2>
+      <p class="section-sub" style="margin:0 auto">We're committed to delivering the highest standard of dental care with a personal touch.</p>
+    </div>
+    <div class="highlights-grid">
+      <div class="highlight-card">
+        <div class="highlight-icon"><i class="fa-solid fa-user-doctor"></i></div>
+        <h3>Experienced Dental Care</h3>
+        <p>Skilled and compassionate dental professionals dedicated to your oral health and comfort at every visit.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="highlight-icon"><i class="fa-solid fa-microscope"></i></div>
+        <h3>Modern Equipment</h3>
+        <p>State-of-the-art dental technology for accurate diagnosis and effective, minimally invasive treatments.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="highlight-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+        <h3>Comfortable Treatments</h3>
+        <p>We prioritize a pain-free, relaxed experience so you feel at ease throughout your treatment.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="highlight-icon"><i class="fa-solid fa-handshake"></i></div>
+        <h3>Trusted Locally</h3>
+        <p>Proudly serving the Indore community with honest advice, transparent pricing, and genuine care.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ABOUT ==================== -->
+<section id="about" style="padding:80px 5%">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-img-wrap">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1588776814546-1ffbb8c2b9d0?w=800&q=80" alt="Yashlok Dental Clinic Indore">
+        </div>
+        <div class="about-badge">
+          <strong>10+</strong>
+          <span>Years of<br>Excellence</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <div class="section-label">About Us</div>
+        <h2 class="section-title">About <span>Yashlok Dental</span></h2>
+        <p style="color:var(--gray-600);line-height:1.9;margin-bottom:10px;font-size:0.95rem">
+          Yashlok Dental is dedicated to providing high-quality dental care in Indore using modern techniques and advanced equipment. Our clinic focuses on helping patients maintain healthy smiles while ensuring comfortable and safe dental treatments.
+        </p>
+        <p style="color:var(--gray-600);line-height:1.9;font-size:0.95rem;margin-bottom:16px">
+          From routine cleanings to complex smile makeovers, we offer comprehensive dental services tailored to the needs of every patient — children and adults alike.
+        </p>
+        <div class="about-features">
+          <div class="about-feat">
+            <div class="about-feat-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div>
+              <h4>Qualified Professionals</h4>
+              <p>Our dentists are certified, trained, and continuously updated with the latest dental advancements.</p>
+            </div>
+          </div>
+          <div class="about-feat">
+            <div class="about-feat-icon"><i class="fa-solid fa-spray-can-sparkles"></i></div>
+            <div>
+              <h4>Sterilized Environment</h4>
+              <p>We follow strict hygiene and sterilization protocols for a safe treatment experience.</p>
+            </div>
+          </div>
+          <div class="about-feat">
+            <div class="about-feat-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <h4>Flexible Appointments</h4>
+              <p>Convenient appointment slots to fit your schedule, including early morning and evening times.</p>
+            </div>
+          </div>
+        </div>
+        <a href="tel:8319323797" class="btn-primary" style="display:inline-flex;margin-top:10px">
+          <i class="fa-solid fa-phone"></i> Call: 8319323797
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SERVICES ==================== -->
+<section class="services" id="services">
+  <div class="section-inner">
+    <div class="services-header">
+      <div class="section-label">Our Services</div>
+      <h2 class="section-title">Complete <span>Dental Services</span></h2>
+      <p class="section-sub">From preventive care to cosmetic dentistry, we offer everything you need for a healthy, beautiful smile.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-tooth"></i></div>
+        <h3>Teeth Cleaning</h3>
+        <p>Professional scaling and polishing to remove plaque, tartar, and stains for a fresh, healthy mouth and brighter smile.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-syringe"></i></div>
+        <h3>Root Canal Treatment</h3>
+        <p>Painless, effective root canal therapy to save infected teeth and eliminate pain with precision modern techniques.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-regular fa-sun"></i></div>
+        <h3>Teeth Whitening</h3>
+        <p>Advanced whitening treatments to brighten your smile by several shades in a single comfortable session.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+        <h3>Dental Implants</h3>
+        <p>Permanent, natural-looking tooth replacements that restore full function and confidence to your smile.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-align-center"></i></div>
+        <h3>Braces & Aligners</h3>
+        <p>Traditional metal braces and clear aligners to correct misaligned teeth for a straighter, healthier smile.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-regular fa-face-smile"></i></div>
+        <h3>Smile Makeover</h3>
+        <p>Comprehensive cosmetic treatments combining veneers, bonding, and whitening to transform your smile entirely.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== APPOINTMENT ==================== -->
+<section class="appointment" id="appointment">
+  <div class="appt-inner">
+    <div class="appt-content">
+      <div class="section-label" style="color:var(--accent)">Book Now</div>
+      <h2>Book Your <br>Appointment</h2>
+      <p>Schedule your visit today and take the first step towards a healthier, more beautiful smile. We'll confirm your appointment within 24 hours.</p>
+      <div class="appt-info">
+        <div class="appt-info-item">
+          <i class="fa-solid fa-location-dot"></i>
+          Yashlok Dental, Indore, Madhya Pradesh, India
+        </div>
+        <div class="appt-info-item">
+          <i class="fa-solid fa-phone"></i>
+          <a href="tel:8319323797" style="color:inherit;text-decoration:none">8319323797</a>
+        </div>
+        <div class="appt-info-item">
+          <i class="fa-solid fa-clock"></i>
+          Mon – Sat: 9:00 AM – 8:00 PM
+        </div>
+        <div class="appt-info-item">
+          <i class="fa-brands fa-whatsapp"></i>
+          WhatsApp Us for Quick Booking
+        </div>
+      </div>
+    </div>
+    <div class="appt-form">
+      <h3><i class="fa-solid fa-calendar-plus" style="color:var(--primary);margin-right:8px"></i>Fill in Your Details</h3>
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" placeholder="Your full name">
+        </div>
+        <div class="form-group">
+          <label>Phone Number *</label>
+          <input type="tel" placeholder="+91 XXXXX XXXXX">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Select Service</label>
+        <select>
+          <option value="">Choose a service...</option>
+          <option>Teeth Cleaning</option>
+          <option>Root Canal Treatment</option>
+          <option>Teeth Whitening</option>
+          <option>Dental Implants</option>
+          <option>Braces & Aligners</option>
+          <option>Smile Makeover</option>
+          <option>Other / Consultation</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Preferred Date</label>
+        <input type="date">
+      </div>
+      <div class="form-group">
+        <label>Message (optional)</label>
+        <textarea placeholder="Tell us about your concern or any special requirement..."></textarea>
+      </div>
+      <button class="btn-form" onclick="submitForm()">
+        <i class="fa-solid fa-calendar-check"></i> Book Appointment
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== REVIEWS ==================== -->
+<section id="reviews" style="padding:80px 5%;background:var(--white)">
+  <div class="section-inner">
+    <div class="reviews-header">
+      <div class="section-label" style="justify-content:center">Testimonials</div>
+      <h2 class="section-title">Happy Patient <span>Reviews</span></h2>
+      <div class="rating-banner">
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <div class="rating-text">
+          <strong>4.8</strong> <span>Rating from 160+ Happy Patients</span>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="reviewer">
+          <div class="reviewer-avatar">P</div>
+          <div class="reviewer-info">
+            <strong>Priya Sharma</strong>
+            <span>Root Canal Treatment</span>
+          </div>
+        </div>
+        <div class="review-stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <p class="review-text">"I was really scared about root canal treatment, but the doctor was so patient and gentle. It was completely painless! The clinic is very clean and modern. Highly recommended to everyone in Indore!"</p>
+      </div>
+      <div class="review-card">
+        <div class="reviewer">
+          <div class="reviewer-avatar" style="background:linear-gradient(135deg,#7c3aed,#a78bfa)">R</div>
+          <div class="reviewer-info">
+            <strong>Rahul Verma</strong>
+            <span>Dental Implants</span>
+          </div>
+        </div>
+        <div class="review-stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <p class="review-text">"Got dental implants done at Yashlok Dental and I'm absolutely thrilled with the results. The implants look and feel completely natural. The staff was professional and caring throughout the entire process."</p>
+      </div>
+      <div class="review-card">
+        <div class="reviewer">
+          <div class="reviewer-avatar" style="background:linear-gradient(135deg,#d97706,#fbbf24)">A</div>
+          <div class="reviewer-info">
+            <strong>Anita Joshi</strong>
+            <span>Smile Makeover</span>
+          </div>
+        </div>
+        <div class="review-stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <p class="review-text">"My smile has completely transformed after the makeover at Yashlok Dental! The doctor understood exactly what I wanted and delivered stunning results. I finally feel confident to smile openly."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TRANSFORMATIONS ==================== -->
+<section style="padding:80px 5%;background:var(--gray-50)" id="transformations">
+  <div class="section-inner">
+    <div style="text-align:center;margin-bottom:50px">
+      <div class="section-label" style="justify-content:center">Gallery</div>
+      <h2 class="section-title">Smile <span>Transformations</span></h2>
+      <p class="section-sub" style="margin:0 auto">Real results from our real patients. See the difference quality dental care can make.</p>
+    </div>
+    <div class="transformations-grid">
+      <div class="transform-card">
+        <div class="transform-images">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="Before">
+          <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=400&q=80" alt="After">
+        </div>
+        <div class="transform-label">
+          <span class="label-before">Before</span>
+          <span class="label-after">After</span>
+        </div>
+        <div class="transform-title">Teeth Whitening Treatment</div>
+      </div>
+      <div class="transform-card">
+        <div class="transform-images">
+          <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=400&q=80" alt="Before">
+          <img src="https://images.unsplash.com/photo-1581056771107-24ca5f033842?w=400&q=80" alt="After">
+        </div>
+        <div class="transform-label">
+          <span class="label-before">Before</span>
+          <span class="label-after">After</span>
+        </div>
+        <div class="transform-title">Braces & Alignment</div>
+      </div>
+      <div class="transform-card">
+        <div class="transform-images">
+          <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400&q=80" alt="Before">
+          <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&q=80" alt="After">
+        </div>
+        <div class="transform-label">
+          <span class="label-before">Before</span>
+          <span class="label-after">After</span>
+        </div>
+        <div class="transform-title">Complete Smile Makeover</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CLINIC GALLERY ==================== -->
+<section class="gallery" id="gallery">
+  <div class="section-inner">
+    <div style="margin-bottom:40px">
+      <div class="section-label">Our Clinic</div>
+      <h2 class="section-title">Inside <span>Yashlok Dental</span></h2>
+      <p class="section-sub">A warm, modern, and hygienic environment designed for your comfort and care.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=900&q=80" alt="Clinic Interior">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=500&q=80" alt="Dental Chair">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=500&q=80" alt="Modern Equipment">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1588776814546-1ffbb8c2b9d0?w=500&q=80" alt="Treatment Area">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?w=500&q=80" alt="Dental Consultation">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== MAP ==================== -->
+<section class="map-section" id="location">
+  <div class="section-inner" style="max-width:1200px">
+    <div style="margin-bottom:40px">
+      <div class="section-label">Location</div>
+      <h2 class="section-title">Find <span>Us in Indore</span></h2>
+      <p class="section-sub">Conveniently located in Indore, Madhya Pradesh. Easy to reach by road.</p>
+    </div>
+    <div class="map-grid">
+      <div class="map-info">
+        <div class="map-info-card">
+          <h4><i class="fa-solid fa-location-dot" style="color:var(--primary)"></i> &nbsp;Address</h4>
+          <p><i class="fa-solid fa-map-marker-alt"></i> Yashlok Dental Clinic, Indore, Madhya Pradesh, India – 452001</p>
+        </div>
+        <div class="map-info-card">
+          <h4><i class="fa-solid fa-phone" style="color:var(--primary)"></i> &nbsp;Contact</h4>
+          <a href="tel:8319323797"><i class="fa-solid fa-phone"></i> +91 8319323797</a>
+          <a href="https://wa.me/918319323797" target="_blank"><i class="fa-brands fa-whatsapp" style="color:#25d366"></i> WhatsApp Us</a>
+        </div>
+        <div class="map-info-card">
+          <h4><i class="fa-solid fa-clock" style="color:var(--primary)"></i> &nbsp;Hours</h4>
+          <p><i class="fa-regular fa-calendar"></i> Monday – Saturday: 9:00 AM – 8:00 PM</p>
+          <p><i class="fa-regular fa-calendar"></i> Sunday: 10:00 AM – 2:00 PM</p>
+        </div>
+        <a href="https://maps.google.com/?q=Yashlok+Dental+Indore" target="_blank" class="btn-primary" style="margin-top:6px">
+          <i class="fa-solid fa-map-location-dot"></i> Get Directions
+        </a>
+      </div>
+      <div class="map-frame">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117929.1259938048!2d75.78898!3d22.7196!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fcad1b410ddb%3A0x96ec4da356240f4!2sIndore%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1691000000000"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Yashlok Dental Location Indore">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FAQ ==================== -->
+<section class="faq" id="faq">
+  <div class="section-inner">
+    <div class="faq-header">
+      <div class="section-label" style="justify-content:center">FAQ</div>
+      <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+      <p class="section-sub" style="margin:0 auto">Have a question? We've answered the most common ones below.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item open">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <h4>Is root canal treatment painful?</h4>
+          <div class="faq-toggle"><i class="fa-solid fa-chevron-down"></i></div>
+        </div>
+        <div class="faq-a">Modern root canal treatment is largely painless thanks to effective local anesthesia. At Yashlok Dental, we use the latest techniques to ensure you feel minimal discomfort during the procedure. Most patients are surprised by how comfortable the treatment actually is.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <h4>How long does teeth whitening take?</h4>
+          <div class="faq-toggle"><i class="fa-solid fa-chevron-down"></i></div>
+        </div>
+        <div class="faq-a">Professional in-clinic teeth whitening typically takes about 60–90 minutes for a single session. Results can last anywhere from 6 months to 2 years depending on your diet and oral care routine. We'll recommend the best whitening plan for your specific needs.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <h4>How often should I visit the dentist?</h4>
+          <div class="faq-toggle"><i class="fa-solid fa-chevron-down"></i></div>
+        </div>
+        <div class="faq-a">We recommend a dental check-up every 6 months for most patients. Regular visits allow us to detect and address small issues before they become bigger problems. Patients with gum disease or other conditions may need more frequent visits.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <h4>Are braces suitable for adults?</h4>
+          <div class="faq-toggle"><i class="fa-solid fa-chevron-down"></i></div>
+        </div>
+        <div class="faq-a">Absolutely! There is no age limit for orthodontic treatment. Adults can benefit greatly from braces or clear aligners. Modern clear aligner options like Invisalign are virtually invisible and very popular among adult patients seeking discreet teeth alignment.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <h4>What is the cost of dental implants?</h4>
+          <div class="faq-toggle"><i class="fa-solid fa-chevron-down"></i></div>
+        </div>
+        <div class="faq-a">The cost of dental implants varies based on the number of implants, the type of crown used, and individual patient conditions. We offer competitive pricing and flexible payment options. Please contact us or book a consultation for a personalized cost estimate.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer id="contact">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="logo" style="margin-bottom:14px;display:inline-flex">
+        <div class="logo-icon"><i class="fa-solid fa-tooth"></i></div>
+        <div class="logo-text">
+          <span class="logo-name">Yashlok Dental</span>
+          <span class="logo-sub">Indore, India</span>
+        </div>
+      </a>
+      <p>Your trusted dental care partner in Indore. We provide modern, comfortable, and affordable dental treatments for the whole family.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/918319323797" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="tel:8319323797" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="#about"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Services</a></li>
+        <li><a href="#appointment"><i class="fa-solid fa-chevron-right"></i> Book Appointment</a></li>
+        <li><a href="#reviews"><i class="fa-solid fa-chevron-right"></i> Patient Reviews</a></li>
+        <li><a href="#gallery"><i class="fa-solid fa-chevron-right"></i> Clinic Gallery</a></li>
+        <li><a href="#faq"><i class="fa-solid fa-chevron-right"></i> FAQs</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Dental Services</h5>
+      <ul>
+        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Teeth Cleaning</a></li>
+        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Root Canal</a></li>
+        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Teeth Whitening</a></li>
+        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Dental Implants</a></li>
+        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Braces & Aligners</a></li>
+        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Smile Makeover</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact Us</h5>
+      <div class="footer-contact">
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Yashlok Dental, Indore, Madhya Pradesh, India – 452001</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <a href="tel:8319323797">+91 8319323797</a>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-brands fa-whatsapp"></i>
+          <a href="https://wa.me/918319323797?text=Hello%2C%20I%20would%20like%20to%20book%20a%20dental%20appointment." target="_blank">Chat on WhatsApp</a>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-clock"></i>
+          <span>Mon–Sat: 9 AM – 8 PM<br>Sunday: 10 AM – 2 PM</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Yashlok Dental. All rights reserved.</span>
+    <span>Made with <i class="fa-solid fa-heart" style="color:#ef4444"></i> for patients in Indore</span>
+  </div>
+</footer>
+
+<!-- ==================== FLOATING BUTTONS ==================== -->
+<a href="https://wa.me/918319323797?text=Hello%2C%20I%20would%20like%20to%20book%20a%20dental%20appointment." 
+   class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<a href="tel:8319323797" class="call-float" aria-label="Call Us">
+  <i class="fa-solid fa-phone"></i>
+</a>
+
+<div class="sticky-call">
+  <a href="tel:8319323797">
+    <i class="fa-solid fa-phone"></i> Call: 8319323797
+  </a>
+</div>
+
+<!-- ==================== JS ==================== -->
+<script>
+  function toggleMenu() {
+    const menu = document.getElementById('mobileMenu');
+    menu.classList.toggle('open');
+  }
+
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    const allItems = document.querySelectorAll('.faq-item');
+    allItems.forEach(i => {
+      if (i !== item) i.classList.remove('open');
+    });
+    item.classList.toggle('open');
+  }
+
+  function submitForm() {
+    alert('Thank you! Your appointment request has been received. We will contact you shortly to confirm.');
+  }
+
+  // Close mobile menu when clicking outside
+  document.addEventListener('click', function(e) {
+    const menu = document.getElementById('mobileMenu');
+    const nav = document.getElementById('navbar');
+    if (menu.classList.contains('open') && !nav.contains(e.target) && !menu.contains(e.target)) {
+      menu.classList.remove('open');
+    }
+  });
+
+  // Smooth scroll for all anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        const offset = 80;
+        const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+
+  // Scroll reveal animation
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.highlight-card, .service-card, .review-card, .transform-card, .gallery-item').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(24px)';
+    el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
